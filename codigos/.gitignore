@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Datasets (descargar por separado)
+data/dataset/
+!data/dataset/README.md
+
+# IMPORTANTE: data/coordenadas/ SÍ está trackeado (119 KB)
+
+# Outputs regenerables
+outputs/
+results/
+
+# EXCEPCIONES: Archivos necesarios para la GUI (NO ignorar estos)
+!outputs/shape_analysis/
+!outputs/shape_analysis/*.json
+!outputs/classifier_warped_lung_best/
+!outputs/classifier_warped_lung_best/sweeps_2026-01-12/
+!outputs/classifier_warped_lung_best/sweeps_2026-01-12/lr2e-4_seed321_on/
+!outputs/classifier_warped_lung_best/sweeps_2026-01-12/lr2e-4_seed321_on/best_classifier.pt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+*.tmp
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# GSD Planning
+.planning/
+=4.0.0
