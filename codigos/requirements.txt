@@ -26,6 +26,7 @@ seaborn>=0.12.0
 
 # Utilities
 tqdm>=4.65.0
+SimpleITK>=2.3.0  # opcional: refinamiento Demons en alineacion por contornos
 
 # CLI
 typer>=0.9.0

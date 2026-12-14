@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Alineación pulmonar densa por contornos: U-Net de segmentación (`src_v2/models/lung_unet.py`), contorno con anclas anatómicas + TPS con control de pliegues y refinamiento Demons opcional (`src_v2/processing/contour_align.py`), scripts de entrenamiento, comparación y alineación, y `docs/ALINEACION_CONTORNOS.md`.
 - Documentation structure under `docs/` with reproduction and session notes.
 - Seed sweep automation scripts for ensemble search.
 - MIT license file.

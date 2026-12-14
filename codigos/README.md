@@ -62,6 +62,16 @@ python -m src_v2 evaluate-classifier \
   --data-dir outputs/warped_lung_best/session_warping --split test
 ```
 
+## Alineación por contornos (nuevo)
+Alternativa al warping de 15 landmarks: U-Net de segmentación pulmonar +
+contorno denso (2×100 puntos con anclas anatómicas) + Thin-Plate Spline hacia
+una forma canónica de contorno. En el test Montgomery+Shenzhen sube el Dice de
+superposición de 0.82 a 0.96 y baja la distancia de contorno de 6.6 a 1.3 px.
+```bash
+python scripts/align_lungs_contour.py --input-dir data/dataset --output-dir outputs/warped_contour
+```
+Detalles, métricas y figuras: `docs/ALINEACION_CONTORNOS.md`.
+
 ## Interfaz Gráfica (Demo)
 Lanzar interfaz web Gradio para demostración interactiva:
 ```bash
